@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# scratch/test files
+scratch*
+test-*.js
+FLOCKMIND_DEVELOPMENT_LOG.md
